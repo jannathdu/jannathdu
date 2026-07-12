@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Most Jannatul Ferdoushy Moriam 👋
 
-<!--
-**jannathdu/jannathdu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Master's Student in Computer Science & Technology at Beijing Institute of Technology (BIT), China
 
-Here are some ideas to get you started:
+💻 Passionate about AI, Web Development, Digital Marketing, Research, and Content Creation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently Learning
+- HTML
+- CSS
+- JavaScript
+- Git & GitHub
+- React.js
+- Artificial Intelligence
+- Digital Marketing
+
+## 🚀 Current Project
+- 💰 Smart Expense Tracker
+
+## 🛠️ Tech Stack
+- HTML5
+- CSS3
+- JavaScript
+- Git
+- GitHub
+
+## 📫 Connect with Me
+
+- 💼 LinkedIn: https://www.linkedin.com/in/jannatul-ferdoushy/
+- 📧 Email: jannathdu17@gmail.com
+
+## 📊 GitHub Goals
+- Build 30+ Real Projects
+- Learn Full Stack Development
+- Explore AI & Machine Learning
+- Contribute to Open Source
+
+⭐ Thanks for visiting my profile!
